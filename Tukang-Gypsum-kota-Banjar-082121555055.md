@@ -14,4 +14,4 @@ n/b :
 3.     Harga tidak termasuk upah angkat kuli dilapangan,bilamana ada kuli bisa dibicarakan dengan cara  “win-win solution”
 4.     Pembayaran DP material onsite sebesar 40 % dari omzet/nilai total borongan proyek,sisanya sesuai progres.
 5.     Harga NEGO tipis.
-Untuk informasi lebih lanjut hubungi kami di : 081297497704 KONONDO GYPSUM CANTIK
+Untuk informasi lebih lanjut hubungi kami di : 082121555055 agun gypsum
